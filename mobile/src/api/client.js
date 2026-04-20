@@ -4,7 +4,9 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 // ⚠️ Change this to your deployed backend URL for production
 // For local testing with Expo Go on physical device, use your PC's LAN IP
 // e.g., 'http://192.168.1.100:5000'
-const API_BASE = 'http://localhost:5000';
+// ⚠️ Production Render Backend
+const API_BASE = 'https://iron-temple-gym.onrender.com';
+// For local testing: 'http://localhost:5001' or your LAN IP
 
 const api = axios.create({
   baseURL: API_BASE,
