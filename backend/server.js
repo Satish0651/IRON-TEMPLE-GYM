@@ -19,9 +19,13 @@ app.use(cors({
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-// ─── Health Check ──────────────────────────────────────────────────────────────
+// ─── Health check & Root ───────────────────────────────────────────────────────
+app.get('/', (req, res) => {
+  res.send('<h1>🏛️ IRON TEMPLE API is LIVE</h1><p>The backend is running successfully.</p>');
+});
+
 app.get('/health', (req, res) => {
-  res.json({ status: 'OK', message: 'AMGYM API is running', timestamp: new Date() });
+  res.json({ status: 'OK', message: 'IRON TEMPLE API is running', timestamp: new Date() });
 });
 
 // ─── Routes ────────────────────────────────────────────────────────────────────
